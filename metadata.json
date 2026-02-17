@@ -1,0 +1,8 @@
+
+{
+  "name": "Broadcast Mastery Lab",
+  "description": "An interactive language learning application where users can listen to broadcasts, interact with transcripts, and practice pronunciation using Gemini Live voice feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
